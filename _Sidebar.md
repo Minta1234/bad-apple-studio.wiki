@@ -1,15 +1,15 @@
-### 🏠 [Home](wiki/Home)
+### 🏠 [Home](https://github.com/Minta1234/bad-apple-studio/wiki)
 
 ### 📖 User Guide
-* [Getting Started / Installation](wiki/Getting-Started)
-* [Using the Android App](/Android-App)
-* [Uploading to SD Card](/SD-Card-Guide)
+* [Getting Started / Installation](https://github.com/Minta1234/bad-apple-studio/wiki/Getting-Started)
+* [Using the Android App](https://github.com/Minta1234/bad-apple-studio/wiki/Android-App)
+* [Uploading to SD Card](https://github.com/Minta1234/bad-apple-studio/wiki/SD-Card-Guide)
 
 ### 🛠️ Support
-* [Troubleshooting](wiki/Troubleshooting)
+* [Troubleshooting](https://github.com/Minta1234/bad-apple-studio/wiki/Troubleshooting)
 
 ### 💻 Developers
-* [Firmware Architecture](/Firmware)
+* [Firmware Architecture](https://github.com/Minta1234/bad-apple-studio/wiki/Firmware)
 
 ---
 **Quick Links**
