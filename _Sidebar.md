@@ -13,6 +13,6 @@
 
 ---
 **Quick Links**
-* [⬇️ Latest Releases](../../releases)
-* [📝 Update Log](../blob/main/update.md)
-* [🐛 Report an Issue](../../issues)
+* [⬇️ Latest Releases](https://github.com/Minta1234/bad-apple-studio/releases)
+* [📝 Update Log](https://github.com/Minta1234/bad-apple-studio/blob/e6b7cbc5b36a837b865498328875733e3a886ff5/update.md)
+* [🐛 Report an Issue](https://github.com/Minta1234/bad-apple-studio/issues)
